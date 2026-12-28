@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_releases_community
+    description: >
+      Staging model for Discogs community data associated with each release.
+      Contains rating stats and user collection/want counts.
+    columns:
+      - name: release_id
+        description: "Unique ID of the release from Discogs"
+      - name: have
+        description: "Number of users who have this release in their collection"
+      - name: want
+        description: "Number of users who want this release"
+      - name: rating_count
+        description: "Number of users who rated the release"
+      - name: rating_average
+        description: "Average rating for the release"

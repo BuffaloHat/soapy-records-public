@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_labels_main
+    description: Staging model for Discogs label metadata.
+    columns:
+      - name: label_id
+        description: Unique identifier for the label.
+      - name: label_name
+        description: Name of the label.
+      - name: profile
+        description: Textual profile describing the label.
+      - name: contact_info
+        description: Contact information for the label.
+      - name: data_quality
+        description: Data quality score or tag from Discogs.
+      - name: uri
+        description: URI linking to the label's Discogs page.
+      - name: resource_url
+        description: API-accessible resource URL for the label.

@@ -1,0 +1,27 @@
+version: 2
+
+models:
+  - name: fct_vinyl_collection
+    description: >
+      Fact table of the personal Vinyl Collection, cleaned and typed for marts.
+      Built from the staging model stg_vinyl_collection.
+    columns:
+      - name: release_id
+        description: Discogs release_id (integer).
+        tests:
+          - not_null
+          - unique
+      - name: artist
+        description: Artist name (string).
+      - name: title
+        description: Release title (string).
+      - name: records
+        description: Number of records in the release (integer; may be null).
+      - name: original_reissue
+        description: Label for Original vs Reissue (string).
+      - name: price
+        description: Purchase price (float).
+      - name: price_otd
+        description: Out-the-door purchase price incl. tax/fees (float).
+      - name: price_per_record
+        description: Price divided by number of records (float).

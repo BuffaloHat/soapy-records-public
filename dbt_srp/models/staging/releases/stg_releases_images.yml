@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_releases_images
+    description: "Staging view for release-level images, including full-size and thumbnail URIs."
+    columns:
+      - name: release_id
+        description: "Unique ID of the release associated with the image."
+      - name: image_type
+        description: "Type of image, typically 'primary' or 'secondary'."
+      - name: image_uri
+        description: "Full-size URI for the image."
+      - name: image_uri_thumbnail
+        description: "URI for the 150px thumbnail version of the image."
+      - name: width
+        description: "Width in pixels of the image."
+      - name: height
+        description: "Height in pixels of the image."

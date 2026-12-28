@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_masters_styles
+    description: Styles associated with master releases.
+    columns:
+      - name: master_id
+        description: Unique identifier for the master release.
+      - name: style
+        description: Genre style classification of the master release.

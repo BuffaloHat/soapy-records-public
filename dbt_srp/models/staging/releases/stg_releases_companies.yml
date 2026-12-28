@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_releases_companies
+    description: |
+      Staging model for Discogs release companies. 
+      Contains company metadata and associations to releases.
+    columns:
+      - name: release_id
+        description: Unique identifier for the release.
+
+      - name: company_id
+        description: Discogs identifier for the associated company.
+
+      - name: name
+        description: Name of the company.
+
+      - name: entity_type_name
+        description: Type of company involvement (e.g., "Recorded At", "Manufactured By").
+
+      - name: resource_url
+        description: API resource URL for the company.

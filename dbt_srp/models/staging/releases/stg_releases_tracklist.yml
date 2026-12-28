@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_releases_tracklist
+    description: One row per track in a release's tracklist.
+    columns:
+      - name: release_id
+        description: The unique identifier of the release.
+      - name: track_position
+        description: Position of the track within the release (e.g., A1, B2).
+      - name: track_title
+        description: Title of the track.
+      - name: track_duration
+        description: Duration of the track in MM:SS or similar format.

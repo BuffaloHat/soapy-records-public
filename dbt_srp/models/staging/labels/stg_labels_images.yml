@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_labels_images
+    description: Staging model for Discogs label images.
+    columns:
+      - name: label_id
+        description: Unique identifier for the label.
+      - name: image_type
+        description: Type of the image (e.g., primary, secondary).
+      - name: image_uri
+        description: URI pointing to the full-size image.
+      - name: width
+        description: Width of the image in pixels.
+      - name: height
+        description: Height of the image in pixels.

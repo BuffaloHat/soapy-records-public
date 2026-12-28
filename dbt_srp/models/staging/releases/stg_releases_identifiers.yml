@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_releases_identifiers
+    description: "Staging view for external identifiers associated with each release."
+    columns:
+      - name: release_id
+        description: "Unique ID of the release."
+      - name: identifier_type
+        description: "Type of identifier (e.g., Barcode, Matrix / Runout)."
+      - name: identifier_value
+        description: "Raw value of the identifier."
+      - name: description
+        description: "Optional description providing additional context."

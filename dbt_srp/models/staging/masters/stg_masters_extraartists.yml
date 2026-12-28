@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_masters_extraartists
+    description: Staging model for extra artists credited at the track level in master releases.
+    columns:
+      - name: track_id
+        description: Unique identifier of the track (Discogs-generated).
+      - name: master_id
+        description: The unique identifier of the master release.
+      - name: artist_id
+        description: The unique identifier of the artist.
+      - name: artist_name
+        description: Name of the credited artist.
+      - name: role
+        description: The credited role of the artist (e.g., Remixer, Featuring).
+      - name: anv
+        description: Artist name variation (alias, alternate spelling).
+      - name: join_phrase
+        description: Join phrase between artists (e.g., "&", "feat.").
+      - name: tracks
+        description: Specific tracks the artist appears on.
+      - name: resource_url
+        description: Discogs API URL for the artist.

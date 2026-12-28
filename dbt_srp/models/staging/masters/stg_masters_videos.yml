@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_masters_videos
+    description: Embedded video content linked to each master release.
+    columns:
+      - name: master_id
+        description: Unique identifier for the master release.
+      - name: video_uri
+        description: URI of the embedded video.
+      - name: video_title
+        description: Title of the video content.
+      - name: video_description
+        description: Description of the video.
+      - name: video_duration
+        description: Duration of the video in seconds.
+      - name: embed_flag
+        description: Boolean indicating whether the video is embeddable.

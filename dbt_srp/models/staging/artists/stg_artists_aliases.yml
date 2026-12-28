@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_artists_aliases
+    description: |
+      Staging model for artist aliases. 
+      Each row links an artist to an alias they may use in releases.
+    columns:
+      - name: artist_id
+        description: The Discogs artist ID (foreign key to stg_artists_main).
+
+      - name: alias_id
+        description: The unique ID representing the alias artist.
+
+      - name: alias_name
+        description: Name used by the alias (text label).

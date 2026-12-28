@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: dim_labels
+    description: Dimension table of music labels including official name, profile metadata, and contact info.
+    columns:
+      - name: label_id
+        description: Foreign key for each label
+        tests:
+          - unique
+
+      - name: label_name
+        description: Official name of the music label.
+
+      - name: label_profile
+        description: Descriptive metadata or label history from Discogs.
+
+      - name: contact_info
+        description: Contact details or headquarters location (if available).

@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_masters_images
+    description: Staging model for images associated with master releases.
+    columns:
+      - name: master_id
+        description: The unique identifier for the master release.
+      - name: image_type
+        description: Type of image (e.g., primary, secondary).
+      - name: image_uri
+        description: Direct URI to the image file.
+      - name: resource_url
+        description: Discogs resource URL for the image.
+      - name: uri150
+        description: URI for the 150-pixel thumbnail image.
+      - name: width
+        description: Width of the image in pixels.
+      - name: height
+        description: Height of the image in pixels.

@@ -1,0 +1,58 @@
+version: 2
+
+models:
+  - name: fct_music_inventory
+    description: Fact table representing the physical music inventory at the release level. Each row represents one unique release.
+    columns:
+      - name: release_id
+        description: Natural key. Discogs release ID.
+        tests:
+          - not_null
+          - unique
+
+      - name: artist_id
+        description: Natural to dim_artists
+        tests:
+          - not_null
+
+      - name: master_id
+        description: Discogs master ID (album grouping).
+
+      - name: label_id
+        description: Foreign key to label dimension.
+
+      - name: album_name
+        description: Title of the album or release.
+
+      - name: artist
+        description: Denormalized artist name from staging.
+
+      - name: catalog_number
+        description: Catalog number associated with the label and release.
+
+      - name: pressing_country
+        description: Country where the release was issued.
+
+      - name: release_year
+        description: Year the release was issued.
+
+      - name: release_date
+        description: Full release date in YYYY-MM-DD format, if available.
+
+      - name: media_type
+        description: Media format (e.g., Vinyl, CD).
+
+      - name: media_desc
+        description: Descriptive details about the format (e.g. Album, Reissue, 180g)
+
+      - name: disc_count
+        description: Number of physical discs (e.g., 2 for 2xLP).
+
+      - name: genre
+        description: Primary genre classification from Discogs.
+
+      - name: track_count
+        description: Number of tracks on the release.
+
+      - name: cover_image_uri
+        description: URI for the primary album artwork.

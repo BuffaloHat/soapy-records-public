@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: stg_artists_members
+    description: Staging model for artist group members and their activity status.
+    columns:
+      - name: artist_id
+        description: The ID of the artist (group).
+      - name: member_id
+        description: The ID of the individual member.
+      - name: member_name
+        description: Display name of the member.
+      - name: active
+        description: Whether the member is currently active in the group.

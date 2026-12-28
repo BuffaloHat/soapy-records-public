@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: fct_collection_bittergrape
+    description: >
+      Fact table representing the Discogs collection of user "bittergrape".
+      Includes personal ratings, folder grouping, condition, and metadata
+      about the collected releases.
+    columns:
+      - name: release_id
+        description: Foreign key to the main release in fct_music_inventory
+        tests:
+          - not_null
+
+      - name: instance_id
+        description: Unique ID of this specific item in the user's collection
+
+      - name: master_id
+        description: Optional Discogs master release ID (if linked)
+
+      - name: album_title
+        description: Release title (renamed from 'title' for clarity)
+
+      - name: date_added
+        description: Timestamp when this item was added to the user's collection
+
+      - name: release_year
+        description: Release year (if known)
+
+      - name: format
+        description: Comma-separated formats (e.g. Vinyl, CD)
+
+      - name: catalog_number
+        description: Catalog number from the label
+
+      - name: folder_id
+        description: "Folder in which this release is stored (default: 0 = 'All')"
+
+      - name: rating
+        description: User-assigned rating (0 to 5 stars)
+
+      - name: condition
+        description: User-defined condition (extracted from notes array)

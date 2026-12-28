@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: dim_album_master
+    description: Dimension table of Discogs album masters (master_id), representing canonical albums or grouped releases.
+    columns:
+      - name: master_id
+        description: Natural key for album master. Discogs master ID (album grouping).
+
+      - name: album_name_master
+        description: Canonical album title for the master release group.
+
+      - name: master_year
+        description: Original release year of the master album.

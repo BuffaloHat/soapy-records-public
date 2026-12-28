@@ -1,0 +1,43 @@
+# Ignore Python virtual environments
+venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore logs and temporary files
+*.log
+logs/
+
+# Ignore DBT local files
+dbt_srp/target/
+dbt_srp/dbt_packages/
+
+# Ignore DuckDB databases and backups
+*.duckdb
+*.parquet
+
+# Ignore OS and editor files
+.DS_Store
+.vscode/
+
+# Ignore sensitive environment variables
+.env
+
+# Ignore legacy or experimental files
+sandbox/
+
+# Ignore dashboard screenshots and working files
+docs/dash/
+
+# Ignore Jupyter checkpoint folders
+.ipynb_checkpoints/
+
+# Ignore all raw and processed data
+/data_raw/
+/sandbox/
+*.json
+*.parquet

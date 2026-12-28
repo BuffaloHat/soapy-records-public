@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_releases_notes
+    description: "Staging view for release-level notes extracted from Discogs."
+    columns:
+      - name: release_id
+        description: "The unique ID of the release."
+      - name: notes
+        description: "Free-form text notes provided in the Discogs release data."

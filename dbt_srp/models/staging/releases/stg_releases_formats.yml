@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_releases_formats
+    description: >
+      Staging model for media format information for each release.
+      Captures quantity, format name, and descriptive tags (e.g., Limited Edition).
+    columns:
+      - name: release_id
+        description: "Discogs release ID"
+      - name: format_name
+        description: "Format name (e.g., Vinyl, CD, Cassette)"
+      - name: format_quantity
+        description: "Quantity of this format (e.g., 2 for a 2xLP)"
+      - name: format_descriptions
+        description: "Descriptive tags like 'Limited Edition', 'Gatefold'"

@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_masters_genres
+    description: Staging model for genres associated with master releases.
+    columns:
+      - name: master_id
+        description: The unique identifier of the master release.
+      - name: genre
+        description: Genre label as defined by Discogs (e.g., Rock, Jazz, Electronic).

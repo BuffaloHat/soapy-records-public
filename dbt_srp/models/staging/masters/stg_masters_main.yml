@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_masters_main
+    description: Staging model for main album-level metadata from Discogs masters data.
+    columns:
+      - name: master_id
+        description: Unique identifier for the master record
+      - name: album_name_master
+        description: Canonical album title for the master record
+      - name: year
+        description: Year the album was released
+      - name: main_release_id
+        description: ID of the main release associated with this master
+      - name: most_recent_release_id
+        description: ID of the most recent release tied to this master
+      - name: num_for_sale
+        description: Number of items currently listed for sale
+      - name: lowest_price
+        description: Lowest price currently listed
+      - name: data_quality
+        description: Quality tag applied to this master record by Discogs

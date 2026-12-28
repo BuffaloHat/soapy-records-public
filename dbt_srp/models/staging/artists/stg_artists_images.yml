@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_artists_images
+    description: |
+      Staging model for Discogs artist images. 
+      Includes metadata about artist image assets and thumbnails.
+    columns:
+      - name: artist_id
+        description: The Discogs artist ID (foreign key to stg_artists_main).
+      - name: type
+        description: The image type (e.g., 'primary', 'secondary').
+      - name: width
+        description: Width of the image in pixels.
+      - name: height
+        description: Height of the image in pixels.
+      - name: uri
+        description: Full-size image URI.
+      - name: uri150
+        description: Thumbnail (150px) image URI.
+      - name: resource_url
+        description: Resource URL from the Discogs API.

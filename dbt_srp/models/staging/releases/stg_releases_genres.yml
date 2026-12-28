@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_releases_genres
+    description: "Staging view for musical genres associated with each release."
+    columns:
+      - name: release_id
+        description: "Unique ID of the release."
+      - name: genre
+        description: "Broad music genre category (e.g., Rock, Jazz, Electronic)."

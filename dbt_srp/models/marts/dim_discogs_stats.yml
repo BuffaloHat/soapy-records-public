@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: dim_discogs_stats
+    description: Dimension table capturing Discogs community statistics per release
+    columns:
+      - name: release_id
+        description: Primary key. Unique ID of the release (used as FK in fact table)
+        tests:
+          - not_null
+          - unique
+
+      - name: rating_count
+        description: Total number of user-submitted ratings for this release
+
+      - name: rating_average
+        description: Average user rating for this release (float, 0–5 scale)
+
+      - name: community_have
+        description: Number of Discogs users who own this release
+
+      - name: community_want
+        description: Number of Discogs users who want this release
+        

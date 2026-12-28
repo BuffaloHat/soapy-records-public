@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: int_releases_inventory
+    description: >
+      Intermediate model that flattens multiple Discogs staging views
+      into one row per release_id. Includes metadata, artist, label,
+      genre, track count, format, and cover image URI.
+    columns:
+      - name: release_id
+        description: Discogs release ID
+        tests:
+          - not_null
+      - name: master_id
+        description: Discogs master ID (album group)
+      - name: album_name
+        description: Title of the album from the release
+      - name: artist_id
+        description: ID of the primary credited artist
+      - name: artist
+        description: Name of the primary credited artist
+      - name: label_id
+        description: ID of the label from the release
+      - name: catalog_number
+        description: Label catalog reference
+      - name: pressing_country
+        description: Country where the release was issued
+      - name: release_date
+        description: Full release date (if available)
+      - name: release_year
+        description: Year extracted from release_date
+      - name: media_type
+        description: General format type (Vinyl, CD, etc.)
+      - name: media_desc
+        description: Descriptive details about the format (e.g. Album, Reissue, 180g)
+      - name: disc_count
+        description: Number of physical discs (estimated from format)
+      - name: genre
+        description: First listed genre from the release
+      - name: track_count
+        description: Number of tracks based on tracklist rows
+      - name: cover_image_uri
+        description: URI to the primary album art image

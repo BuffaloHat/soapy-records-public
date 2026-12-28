@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_artists_main
+    description: |
+      Staging model for main artist records from Discogs.
+      Includes artist metadata such as name, real name, and profile description.
+    columns:
+      - name: artist_id
+        description: Discogs artist ID (primary key).
+
+      - name: artist_name
+        description: Display name of the artist.
+
+      - name: real_name
+        description: Real name of the artist (nullable).
+
+      - name: profile
+        description: Text profile or biography of the artist.
+
+      - name: data_quality
+        description: Discogs-defined quality rating of the artist record.

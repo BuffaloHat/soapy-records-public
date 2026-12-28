@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_releases_styles
+    description: "Staging view for musical styles associated with each release."
+    columns:
+      - name: release_id
+        description: "Unique ID of the release."
+      - name: style
+        description: "Genre-specific style label (e.g., Synth-pop, Deep House)."

@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: dim_images
+    description: Dimension table containing Discogs release images, one row per image
+    columns:
+      - name: release_id
+        description: Natural key linking to fct_music_inventory and other release-based tables
+        tests:
+          - not_null
+
+      - name: image_uri
+        description: Full-size URI of the image from Discogs
+
+      - name: image_uri_thumbnail
+        description: Thumbnail-sized URI for the image
+
+      - name: image_type
+        description: Type of image (e.g. primary, secondary)
+
+      - name: width
+        description: Width of the image in pixels
+
+      - name: height
+        description: Height of the image in pixels
+
+      - name: description
+        description: Optional annotation or caption for the image (currently null)

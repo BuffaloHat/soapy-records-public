@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_releases_artists
+    description: >
+      Staging model for release-level artist participation. 
+      One row per artist per release (main artist credits only).
+    columns:
+      - name: release_id
+        description: "Unique ID of the release from Discogs"
+      - name: artist_id
+        description: "Unique ID of the artist credited on this release"
+      - name: artist_name
+        description: "Display name of the credited artist"
+      - name: anv
+        description: "Artist name variation as used on the release"
+      - name: role
+        description: "Role or contribution of the artist (e.g., Guitar, Vocals)"
+      - name: join_phrase
+        description: "Join phrase for multiple artists (e.g., 'feat.', 'and')"

@@ -1,0 +1,55 @@
+version: 2
+
+models:
+  - name: stg_collection_main_bittergrape
+    description: >
+      Staging model for the Discogs user collection (bittergrape).
+      Based on the flattened output of the authenticated Discogs API call.
+    columns:
+      - name: release_id
+        description: Primary key from Discogs release
+        tests:
+          - not_null
+          - unique
+
+      - name: instance_id
+        description: Unique ID for this specific item in the user’s collection
+
+      - name: folder_id
+        description: ID of the folder the item resides in (default 0 = 'All')
+
+      - name: rating
+        description: User-assigned rating (0–5 stars)
+
+      - name: date_added
+        description: Date the item was added to the collection
+
+      - name: master_id
+        description: Optional ID of the Discogs master release, if linked
+
+      - name: title
+        description: Release title
+
+      - name: year
+        description: Release year (may be null or imprecise)
+
+      - name: label
+        description: Comma-separated list of labels for the release
+
+      - name: format
+        description: Comma-separated list of formats (e.g., Vinyl, 12")
+
+      - name: country
+        description: Country of manufacture (if available)
+
+      - name: catalog_number
+        description: Catalog number associated with the release (from label)
+
+      - name: genre
+        description: Comma-separated genres for the release
+
+      - name: style
+        description: Comma-separated styles for the release
+
+      - name: condition
+        description: User-defined condition pulled from notes array

@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_artists_urls
+    description: Staging model for artist-related external URLs.
+    columns:
+      - name: artist_id
+        description: The ID of the artist.
+      - name: url
+        description: External URL associated with the artist (e.g., social media, websites).

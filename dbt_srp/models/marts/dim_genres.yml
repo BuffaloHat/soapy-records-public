@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: dim_genres
+    description: Dimension table of genre and style combinations per release_id, used for descriptive enrichment and classification.
+    columns:
+      - name: release_id
+        description: Natural Key and Discogs release ID.
+        tests:
+          - not_null
+          - unique
+
+      - name: genre
+        description: Comma-separated list of genres associated with the release.
+
+      - name: style
+        description: Comma-separated list of styles associated with the release.
+
+      - name: genre_style
+        description: Combined comma-separated field of genres and styles for display or filtering purposes.

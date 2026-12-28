@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_releases_labels
+    description: >
+      Staging model mapping releases to their associated labels and catalog numbers.
+    columns:
+      - name: release_id
+        description: "Discogs release ID"
+      - name: label_id
+        description: "Discogs label ID"
+      - name: label_name
+        description: "Name of the label for this release"
+      - name: catalog_number
+        description: "Label's catalog reference for this release"

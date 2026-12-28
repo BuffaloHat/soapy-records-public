@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: stg_releases_main
+    description: Staging model for the main release-level metadata from Discogs.
+    columns:
+      - name: release_id
+        description: Unique identifier for each release.
+      - name: title
+        description: Title of the release.
+      - name: status
+        description: Release status (e.g. "Accepted", "Draft").
+      - name: year
+        description: Year the release was issued.
+      - name: released
+        description: Full release date string, when available.
+      - name: country
+        description: Country where the release was distributed.
+      - name: master_id
+        description: Foreign key pointing to master record (album-level).
+      - name: notes
+        description: Free-text notes about the release.
+      - name: data_quality
+        description: Discogs-assigned quality grade of the data.

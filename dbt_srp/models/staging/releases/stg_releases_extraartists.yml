@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_releases_extraartists
+    description: >
+      Staging model for extra artists associated with specific tracks on a release.
+      Includes track position, artist name, and role.
+    columns:
+      - name: release_id
+        description: "Discogs release ID"
+      - name: track_title
+        description: "Track title where the extra artist appears"
+      - name: track_position
+        description: "Position of the track in the release (e.g., A1, B2)"
+      - name: artist_name
+        description: "Display name of the extra artist"
+      - name: role
+        description: "Role or contribution (e.g., Guitar, Producer)"
+      - name: artist_id
+        description: "Discogs artist ID of the extra artist"

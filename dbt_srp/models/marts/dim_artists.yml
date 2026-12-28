@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: dim_artists
+    description: Dimension table of artists with display name, real name, profile text, and image.
+    columns:
+      - name: artist_id
+        description: Natural key for the artist
+
+      - name: artist_name
+        description: Public-facing artist name used on releases.
+
+      - name: real_name
+        description: Legal or real name of the artist (nullable).
+
+      - name: profile
+        description: Biographical or descriptive profile of the artist.
+
+      - name: artist_image_uri
+        description: Full-size image URL for the artist (first image if available).
